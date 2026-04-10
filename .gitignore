@@ -1,0 +1,20 @@
+# Python
+triage_system/backend/venv/
+triage_system/backend/__pycache__/
+triage_system/backend/*.pyc
+triage_system/backend/.env
+triage_system/backend/triage.db
+triage_system/backend/chroma_db/
+
+# Node
+triage_system/frontend/node_modules/
+triage_system/frontend/dist/
+triage_system/frontend/.env
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
